@@ -1,8 +1,17 @@
+# Udon UwUtils
+Reava makes Udon stuff.
+You'll find all sorts of niche scripts made in U# by myself for different projects, revisited & cleaned for everyone's use.
+
+**WARNING**: Those are currently not tested for U#1.0, I'll make another release for it in the future, when more widly used.
+
 - **iTP**:
-Literally just TPs you on interact, that's it. Takes a gameObject transform input.
+Literally just TPs you on interact, that's it.
 
 - **InteractSwitch**:
 On interact, enables an array of gameObjects, and disables a second array. Does NOT revert once pressed again, it SETS the state and is NOT synced.
+
+- **PlayerListManager**:
+Not ready for public use yet, this will be part of a prefab once ready.
 
 - **TagAssigner**:
 Functions as a whitelist with functions, assigns a Tag to anyone who matches their username to the user Array of the behavior on world join. Local, also behaves like the InteractSwitch if your username matches. has a toggle to TP the whitelisted user on Join (currently not functionning).
@@ -31,11 +40,20 @@ Handy tool to display the local user's tag and output it to the debugLogs or tex
 - **TagArrayTP**:
 Have a lot of tags & want each one to TP the user to a different spot ? Well... this does it all for ya! Even has a fallback target when the user doesn't have a tag (can be disabled to disallow TPing when no matching ranks are found)
 
+- **ActionRelay**:
+Wanna use a button to push another button ? Do the same as UI can do ? Yup, just type the event name (like "\_interact"), if you want a delay or not & for how many seconds.... and you're good to go! You can also check the state of another object to ignore the delay if that object is on / off.
+
+- **UdonKeybinds**:
+Send an event call to 6 different udon behaviors based on keybinds, serves either for RollTheRed's Camera System or as a code template. Press CTRL + 1 to 6 to trigger changes. CTRL + 0 to toggle keybinds ON/OFF, defaults to ON unless changed.
+
+- **AnimatorDriver**:
+Inverts a boolean on an animator on interact... and that's it
+
 ## **Requirements**
 Check updates before reporting issues.
 
 - **[Unity](https://docs.vrchat.com/docs/current-unity-version)** (Tested: v2019.4.31f1)
-- **[VRChat Worlds SDK3](https://vrchat.com/home/download)** (Tested: v2021.11.24.16.19)
+- **[VRChat Worlds SDK3](https://vrchat.com/home/download)** (Tested: v2022.05.27.22.48)
 - **[UdonSharp](https://github.com/MerlinVR/UdonSharp/)** (Tested: v0.20.3)
 - **Text Mesh Pro** is required for AxisGuides, and can be required to use some scripts, can be imported anytime.
 
@@ -44,9 +62,7 @@ Check updates before reporting issues.
 A package containing a Blender & Unity Axis model for debugging or display, <1kb texture & 1 Meter scale (bounds)
 
 ## **Links**
-My work is heavily inspired and i'm a begginer at U#, if you have any issues, feel free to DM me / Join this discord:
+If you have any issues, feel free to DM me / Join this discord:
 - https://discord.gg/TxYwUFKbUS
 
-***Example world:*** https://vrchat.com/home/world/wrld_bd34e017-bdbd-4150-9577-660cd1ff29f7
-
-*This world currently only shows Spinny & the varying Tag scripts and aims to show more in the future.*
+Some tutorials might be posted on my Youtube: https://www.youtube.com/channel/UCm3RYWUql-2yGt8K2u9eFEg/
